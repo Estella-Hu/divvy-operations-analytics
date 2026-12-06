@@ -13,7 +13,7 @@ java = "temurin-17"
 # === Tasks
 [tasks.venv-create]
 description = "✨ Create Python virtual environment (.venv)"
-run = "uv venv"
+run = "uv venv --python 3.12"
 
 [tasks.venv-remove]
 description = "💥 Remove Python virtual environment folder (.venv)"
@@ -21,7 +21,7 @@ run = "rm -r .venv"
 
 [tasks.inst-python-deps]
 description = "💾 Install Python dependencies via uv"
-run = "uv sync --all-extras"
+run = "uv sync --python 3.12 --all-extras"
 
 [tasks.inst-node-deps]
 description = "📦 Install Node.js dependencies via pnpm"
