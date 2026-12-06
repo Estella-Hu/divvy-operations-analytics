@@ -1,0 +1,39 @@
+{
+  "definition": "Installed, renting, report age 0–900 seconds at collection, and nonnegative available-bike count; empty means zero bikes",
+  "freshness_threshold_seconds": 900,
+  "snapshot_count": 60,
+  "first_collection_utc": "2026-12-05T23:56:04.681659Z",
+  "last_collection_utc": "2026-12-06T01:14:32.383378Z",
+  "total_observations": 125100,
+  "eligible_station_observations": 69927,
+  "empty_station_observations": 3947,
+  "pooled_empty_share_pct": 5.6445,
+  "lowest_snapshot_empty_share": {
+    "source_file": "20261205T235604_681659Z_4802a91d.json",
+    "collected_at_utc": "2026-12-05T23:56:04.681659Z",
+    "observations": 2085,
+    "eligible_stations": 1166,
+    "empty_stations": 59,
+    "empty_share_pct": 5.06
+  },
+  "highest_snapshot_empty_share": {
+    "source_file": "20261206T005029_155768Z_88d5145a.json",
+    "collected_at_utc": "2026-12-06T00:50:29.155768Z",
+    "observations": 2085,
+    "eligible_stations": 1165,
+    "empty_stations": 71,
+    "empty_share_pct": 6.0944
+  },
+  "duplicate_station_snapshot_groups": 0,
+  "missing_from_processed": [],
+  "raw_vs_processed_mismatches": [],
+  "passed": true,
+  "limitations": [
+    "Collected-window observations, not current availability.",
+    "Repeated station observations are not unique stations.",
+    "Pooled share is not a time-weighted empty-duration estimate.",
+    "Eligible station membership may change between snapshots.",
+    "A 15-minute freshness threshold is an analytical choice.",
+    "Execution uses local[2], not a multi-machine cluster."
+  ]
+}

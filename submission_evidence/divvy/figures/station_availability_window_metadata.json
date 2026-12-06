@@ -1,0 +1,13 @@
+{
+  "source": "observation_window_summary.csv",
+  "snapshot_count": 60,
+  "timezone": "America/Chicago",
+  "line_break_threshold_seconds": 120,
+  "pooled_empty_share_pct": 5.6444577916970555,
+  "collection_gaps_over_120_seconds": [
+    {
+      "from": "2026-12-05T17:56:04.681659-06:00",
+      "to": "2026-12-05T18:14:54.640809-06:00"
+    }
+  ]
+}

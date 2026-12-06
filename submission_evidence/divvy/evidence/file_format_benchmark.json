@@ -1,0 +1,114 @@
+{
+  "duckdb_version": "1.4.3",
+  "python_version": "3.12.13",
+  "platform": "macOS-15.7.1-arm64-arm-64bit",
+  "threads": 2,
+  "raw_rows": 140534,
+  "csv_sha256": "ee9f637c1678e509db46d1fd0d1bc0c09c8fcc9b8a7bf5da32e6c125e6124ec7",
+  "csv_bytes": 28300500,
+  "parquet_bytes": 4618318,
+  "parquet_compression": "ZSTD",
+  "column_types": "All VARCHAR in both formats",
+  "conversion_seconds": 0.1947187497280538,
+  "row_content_differences": 0,
+  "query_results_equal": true,
+  "measured_runs_per_format": 7,
+  "median_seconds": {
+    "csv": 0.03790841717272997,
+    "parquet": 0.02518999995663762
+  },
+  "csv_median_divided_by_parquet_median": 1.5048994536715359,
+  "trials": [
+    {
+      "trial": 1,
+      "position": 1,
+      "format": "csv",
+      "seconds": 0.08917137514799833
+    },
+    {
+      "trial": 1,
+      "position": 2,
+      "format": "parquet",
+      "seconds": 0.030260333325713873
+    },
+    {
+      "trial": 2,
+      "position": 1,
+      "format": "parquet",
+      "seconds": 0.04071987513452768
+    },
+    {
+      "trial": 2,
+      "position": 2,
+      "format": "csv",
+      "seconds": 0.03790841717272997
+    },
+    {
+      "trial": 3,
+      "position": 1,
+      "format": "csv",
+      "seconds": 0.03800399973988533
+    },
+    {
+      "trial": 3,
+      "position": 2,
+      "format": "parquet",
+      "seconds": 0.024745542090386152
+    },
+    {
+      "trial": 4,
+      "position": 1,
+      "format": "parquet",
+      "seconds": 0.024647332727909088
+    },
+    {
+      "trial": 4,
+      "position": 2,
+      "format": "csv",
+      "seconds": 0.03832945832982659
+    },
+    {
+      "trial": 5,
+      "position": 1,
+      "format": "csv",
+      "seconds": 0.035887209232896566
+    },
+    {
+      "trial": 5,
+      "position": 2,
+      "format": "parquet",
+      "seconds": 0.027656124904751778
+    },
+    {
+      "trial": 6,
+      "position": 1,
+      "format": "parquet",
+      "seconds": 0.02518999995663762
+    },
+    {
+      "trial": 6,
+      "position": 2,
+      "format": "csv",
+      "seconds": 0.03557816706597805
+    },
+    {
+      "trial": 7,
+      "position": 1,
+      "format": "csv",
+      "seconds": 0.036449875216931105
+    },
+    {
+      "trial": 7,
+      "position": 2,
+      "format": "parquet",
+      "seconds": 0.024471250362694263
+    }
+  ],
+  "limitations": [
+    "Single-machine, small-data file-format experiment.",
+    "OS file cache was not cleared; these are warmed-file measurements.",
+    "Query timing includes execute and fetch, excludes connection/view setup.",
+    "Conversion and full-content validation are outside query timing.",
+    "Does not measure distributed scale-out or cold-storage performance."
+  ]
+}

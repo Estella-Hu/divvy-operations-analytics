@@ -1,0 +1,71 @@
+{
+  "createTime": "2026-12-06T04:13:25.080771Z",
+  "creator": "estellahu1120@gmail.com",
+  "environmentConfig": {
+    "executionConfig": {
+      "authenticationConfig": {},
+      "serviceAccount": "divvy-spark@divvy-final-project.iam.gserviceaccount.com",
+      "stagingBucket": "divvy-final-project-558244501740-data",
+      "subnetworkUri": "projects/divvy-final-project/regions/us-central1/subnetworks/default",
+      "ttl": "1200s"
+    },
+    "peripheralsConfig": {
+      "sparkHistoryServerConfig": {}
+    }
+  },
+  "labels": {
+    "goog-dataproc-batch-id": "divvy-history-check-001",
+    "goog-dataproc-batch-uuid": "fd6e8a0c-240a-4bef-b866-92b4c39250c7",
+    "goog-dataproc-drz-resource-uuid": "batch-fd6e8a0c-240a-4bef-b866-92b4c39250c7",
+    "goog-dataproc-location": "us-central1"
+  },
+  "name": "projects/divvy-final-project/locations/us-central1/batches/divvy-history-check-001",
+  "operation": "projects/divvy-final-project/regions/us-central1/operations/bef3dc66-9618-3d0e-8270-0fbc372f1f23",
+  "pysparkBatch": {
+    "args": [
+      "--input=gs://divvy-final-project-558244501740-data/input/trips_202512.csv",
+      "--output=gs://divvy-final-project-558244501740-data/results/history-check-001"
+    ],
+    "mainPythonFileUri": "gs://divvy-final-project-558244501740-data/dependencies/verify_history_cloud.py"
+  },
+  "runtimeConfig": {
+    "properties": {
+      "dataproc:dataproc.tier": "standard",
+      "spark:spark.app.name": "projects/divvy-final-project/locations/us-central1/batches/divvy-history-check-001",
+      "spark:spark.dataproc.autotuning.cohortId": "fd6e8a0c-240a-4bef-b866-92b4c39250c7",
+      "spark:spark.dataproc.engine": "default",
+      "spark:spark.dataproc.lightningEngine.runtime": "default",
+      "spark:spark.dataproc.scaling.version": "2",
+      "spark:spark.driver.cores": "4",
+      "spark:spark.driver.memory": "8g",
+      "spark:spark.driver.memoryOverhead": "2g",
+      "spark:spark.dynamicAllocation.enabled": "false",
+      "spark:spark.dynamicAllocation.executorAllocationRatio": "0.3",
+      "spark:spark.executor.cores": "4",
+      "spark:spark.executor.instances": "2",
+      "spark:spark.executor.memory": "8g",
+      "spark:spark.executor.memoryOverhead": "2g"
+    },
+    "version": "2.2.91"
+  },
+  "runtimeInfo": {
+    "cohortInfo": {
+      "cohort": "fd6e8a0c-240a-4bef-b866-92b4c39250c7"
+    },
+    "outputUri": "gs://divvy-final-project-558244501740-data/google-cloud-dataproc-metainfo/7f7048a5-5200-4c00-b257-4589dd213d44/jobs/srvls-batch-fd6e8a0c-240a-4bef-b866-92b4c39250c7/driveroutput",
+    "propertiesInfo": {}
+  },
+  "state": "SUCCEEDED",
+  "stateHistory": [
+    {
+      "state": "PENDING",
+      "stateStartTime": "2026-12-06T04:13:25.080771Z"
+    },
+    {
+      "state": "RUNNING",
+      "stateStartTime": "2026-12-06T04:14:31.367874Z"
+    }
+  ],
+  "stateTime": "2026-12-06T04:15:12.739585Z",
+  "uuid": "fd6e8a0c-240a-4bef-b866-92b4c39250c7"
+}

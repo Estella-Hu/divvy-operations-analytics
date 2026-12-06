@@ -1,0 +1,42 @@
+{
+  "source": "202512-divvy-tripdata.zip",
+  "scope": "All rows in the supplied CSV; no December-start filter",
+  "timestamp_assumption": "Source timestamps are local wall-clock times",
+  "raw_rows": 140534,
+  "missing_by_column": {
+    "ride_id": 0,
+    "rideable_type": 0,
+    "started_at": 0,
+    "ended_at": 0,
+    "start_station_name": 26926,
+    "start_station_id": 26926,
+    "end_station_name": 30045,
+    "end_station_id": 30045,
+    "start_lat": 0,
+    "start_lng": 0,
+    "end_lat": 122,
+    "end_lng": 122,
+    "member_casual": 0
+  },
+  "invalid_timestamp_rows": 0,
+  "nonpositive_duration_rows": 0,
+  "positive_duration_rows": 140534,
+  "positive_duration_minutes": {
+    "median": 7.324475,
+    "p95": 28.012535000000007,
+    "p99": 59.29351616666675,
+    "maximum": 1499.9618166666667
+  },
+  "over_24h_rows": 125,
+  "duration_bins": {
+    "0\u20135": 42344,
+    "5\u201310": 50290,
+    "10\u201320": 33129,
+    "20\u201330": 8726,
+    "30\u201360": 4668,
+    "60\u2013120": 674,
+    "120\u20131440": 578,
+    ">1440": 125
+  },
+  "bin_definition": "Minutes; lower bound excluded, upper bound included"
+}

@@ -1,0 +1,146 @@
+[brand]
+displayName = "Divvy Operations Lens"
+logoPrefix = "divvy"
+logoAccent = "lens"
+footerName = "Divvy Operations Lens"
+
+[seo]
+locale = "en_US"
+title = "Divvy Operations Lens | Bike-share Analytics"
+description = "Explore historical Chicago bike-share activity with SQL-backed answers, station rankings, daily trends, and explicit data coverage checks."
+keywords = [
+    "Divvy",
+    "Chicago",
+    "Bike-share",
+    "Station Analytics",
+    "Spark",
+    "PostgreSQL",
+    "AI Analytics",
+    "Data Quality",
+]
+
+[[capabilities]]
+icon = "BarChart3"
+title = "Daily Activity"
+subtitle = "See how recorded trip volume changes across dates"
+tooltip = "Daily counts group valid trips by their start date. They cover the supplied December 2025 file and retain trips with missing station codes."
+
+[[capabilities]]
+icon = "Users"
+title = "Station Activity"
+subtitle = "Find stations with the most recorded departures and arrivals"
+tooltip = "Station activity counts departures and arrivals with known station codes. A trip can contribute two endpoints, so total activity is not a distinct trip count."
+
+[[capabilities]]
+icon = "AlertTriangle"
+title = "Flow Imbalance"
+subtitle = "Compare recorded departures with arrivals at each station"
+tooltip = "Net outflow is departures minus arrivals. It can identify patterns for investigation, but does not measure current inventory, unmet demand, or how many bikes to move."
+
+[[capabilities]]
+icon = "Shield"
+title = "Data Coverage"
+subtitle = "Understand missing station codes and unusual trip durations"
+tooltip = "Coverage measures how many trips have usable endpoint codes. Duration comparisons show how trips longer than 24 hours influence averages without assuming those records are errors."
+
+[home]
+tagline = "Chicago Bike-share Analytics"
+description = "Explore historical Divvy trip patterns through natural conversation. Compare daily volume, rank station activity, and investigate flow imbalances with clear definitions and SQL-backed evidence."
+blurb = "Historical analysis from the December 2025 trip file. Live station availability is not yet available in chat."
+techStack = ["Spark", "DuckDB", "MongoDB Atlas", "PostgreSQL", "Next.js"]
+
+[home.headline]
+prefix = "Divvy Operations "
+accent = "Lens"
+
+[home.cta]
+title = "Explore Trip Patterns"
+subtitle = "Ask about daily volume, station activity, and data coverage"
+
+[home.businessContext]
+triggerLabel = "What can this data tell us?"
+title = "Understanding bike-share activity"
+subtitle = "Recorded trips reveal activity patterns. Missing endpoints, month boundaries, and historical coverage determine how those patterns should be interpreted."
+
+[chat]
+agent = "Divvy Lens"
+welcomeSubtitle = "Explore historical Chicago bike-share activity with SQL-backed answers."
+tryExamples = "Try: \"Which stations had the most departures?\" or \"Which dates had the most trips?\""
+suggestionsHint = "Ask a question or choose an example"
+inputPlaceholder = "Ask about historical Divvy activity..."
+
+[chat.messages]
+welcomeMessage = "I can help explore December 2025 trip summaries, station activity, and data coverage. Current bike availability is not connected to this chat."
+waitForResponse = "Wait for the current answer to finish first."
+
+[[chat.suggestedActions]]
+render = "free"
+title = "Introduction"
+label = "What can I analyze?"
+action = "What can you help me analyze? Explain the available historical tables and the main limitations."
+
+[[chat.suggestedActions]]
+render = "chart"
+title = "Daily Trend"
+label = "How did daily volume change?"
+action = "Show trip counts for the last 14 available dates as a line chart, ordered chronologically. State the date range and describe the pattern without assuming its cause."
+
+[[chat.suggestedActions]]
+render = "flowchart"
+title = "Data Journey"
+label = "How does data reach this app?"
+action = "Explain the historical data processing flow from the source trip file through quality flags and summaries to PostgreSQL and a read-only answer, as a flowchart. Do not imply live data is available in chat."
+
+[[chat.suggestedActions]]
+render = "table"
+title = "Busiest Dates"
+label = "Which dates had the most trips?"
+action = "List the ten dates with the most recorded trips as a Markdown table, and show the SQL you ran. Include the data period."
+
+[[chat.suggestedActions]]
+render = "free"
+title = "Coverage"
+label = "How much station information is missing?"
+action = "Calculate the overall start and end station coverage percentages for December 2025. Explain why the two percentages can differ."
+
+[[chat.suggestedActions]]
+render = "chart"
+title = "Station Departures"
+label = "Which stations had the most departures?"
+action = "Show the top ten stations by December 2025 departures as a bar chart. Use station codes as labels and explain the endpoint coverage limitation."
+
+[[chat.suggestedActions]]
+render = "table"
+title = "Net Outflow"
+label = "Where did departures exceed arrivals?"
+action = "List the ten stations with the largest positive net outflow in December 2025 as a Markdown table, and show the SQL you ran. Include departures, arrivals, and station names."
+
+[[chat.suggestedActions]]
+render = "flowchart"
+title = "Daily Counting"
+label = "Which trips enter daily totals?"
+action = "Explain the rules for including a trip in the daily historical totals as a flowchart. Show how missing station codes and durations over 24 hours are handled, without inventing record counts."
+
+[[chat.suggestedActions]]
+render = "chart"
+title = "Station Comparison"
+label = "How do departures and arrivals compare?"
+action = "For the five stations with the highest total activity in December 2025, show departures and arrivals as a bar chart with two series. Explain that total activity counts endpoints."
+
+[[chat.suggestedActions]]
+render = "table"
+title = "Net Inflow"
+label = "Where did arrivals exceed departures?"
+action = "List the ten stations with the largest positive net inflow in December 2025 as a Markdown table, and show the SQL you ran. Define net inflow as arrivals minus departures."
+
+[[chat.suggestedActions]]
+render = "flowchart"
+title = "Endpoint Rules"
+label = "How are station events counted?"
+action = "Explain how a valid trip contributes independently to December station departures and arrivals as a flowchart. Include the event-time and nonmissing station-code rules."
+
+[[chat.suggestedActions]]
+render = "free"
+title = "Long Trips"
+label = "Do long trips change the average?"
+action = "Compare overall average trip duration with the average excluding trips over 24 hours. Use the correct weighted denominators, report minutes, and explain why long trips are not automatically errors."

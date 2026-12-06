@@ -1,0 +1,19 @@
+{
+  "sql_input": "Spark daily Parquet output",
+  "independent_input": "Original trip CSV inside downloaded ZIP",
+  "scope": "Positive-duration trips starting in December 2025",
+  "timestamp_assumption": "Source timestamps are local wall-clock times",
+  "calendar_complete": true,
+  "days_checked": 31,
+  "fields_checked_per_day": 5,
+  "raw_trip_count": 140522,
+  "invalid_timestamp_rows": 0,
+  "mismatches": [],
+  "passed": true,
+  "definitions": {
+    "rank": "Descending trip count; ties share rank with gaps",
+    "day_over_day_pct": "100 * (today - previous day) / previous day",
+    "moving_average_7d": "Current day plus six previous calendar days",
+    "incomplete_windows": "NULL, not a shorter-window average"
+  }
+}

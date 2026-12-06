@@ -1,0 +1,41 @@
+{
+  "created_at_utc": "2026-12-06T04:15:01.289799+00:00",
+  "input": "gs://divvy-final-project-558244501740-data/input/trips_202512.csv",
+  "spark_version": "3.5.3",
+  "spark_master": "spark://gdpic-srvls-batch-fd6e8a0c-240a-4bef-b866-92b4c39250c7-m:7077",
+  "application_id": "app-20261206041441953-0590",
+  "default_parallelism": 8,
+  "analysis_partitions": 8,
+  "analysis_elapsed_seconds": 17.99,
+  "actual": {
+    "trip_count_all": 140522,
+    "total_duration_us_all": 108505003838000,
+    "trip_count_at_most_24h": 140400,
+    "total_duration_us_at_most_24h": 97531440869000,
+    "average_minutes_all": 12.87,
+    "average_minutes_at_most_24h": 11.58
+  },
+  "expected_from_independent_raw_csv_check": {
+    "trip_count_all": 140522,
+    "total_duration_us_all": 108505003838000,
+    "trip_count_at_most_24h": 140400,
+    "total_duration_us_at_most_24h": 97531440869000,
+    "average_minutes_all": 12.87,
+    "average_minutes_at_most_24h": 11.58
+  },
+  "checks": {
+    "trip_count_all": true,
+    "total_duration_us_all": true,
+    "trip_count_at_most_24h": true,
+    "total_duration_us_at_most_24h": true,
+    "average_minutes_all": true,
+    "average_minutes_at_most_24h": true
+  },
+  "passed": true,
+  "scope": "Positive-duration trips starting in December 2025",
+  "limitations": [
+    "Elapsed time excludes cloud resource provisioning.",
+    "This small-data validation is not a scalability benchmark.",
+    "Partition count alone does not prove multiple workers executed tasks."
+  ]
+}

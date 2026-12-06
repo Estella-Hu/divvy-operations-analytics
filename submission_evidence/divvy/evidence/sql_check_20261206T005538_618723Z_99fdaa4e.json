@@ -1,0 +1,18 @@
+{
+  "snapshot_file": "20261206T005538_618723Z_99fdaa4e.json",
+  "snapshot_sha256": "c5c8cd0c6d57ef418cc8fbe71833d934cdfc5e4cb32d8693e03f13d736486ffb",
+  "collected_at": "2026-12-06T00:55:38.618723+00:00",
+  "freshness_threshold_seconds": 900,
+  "metric_definition": "Zero available bikes among installed, rental-enabled stations with valid nonnegative bike counts and last_reported within 15 minutes of collection. No capacity filter.",
+  "duckdb": {
+    "eligible_stations": 1165,
+    "empty_stations": 70,
+    "empty_share": 0.060085836909871244
+  },
+  "python": {
+    "eligible_stations": 1165,
+    "empty_stations": 70
+  },
+  "passed": true,
+  "sql": "\nWITH expanded AS (\n    SELECT\n        CAST(collected_at AS TIMESTAMPTZ) AS collected_at,\n        unnest(payload.data.stations) AS station\n    FROM snapshot\n),\neligible AS (\n    SELECT *\n    FROM expanded\n    WHERE station.is_installed = 1\n      AND station.is_renting = 1\n      AND station.last_reported > 0\n      AND (\n          epoch(collected_at) - station.last_reported\n      ) BETWEEN 0 AND 900\n      AND station.num_bikes_available >= 0\n)\nSELECT\n    COUNT(*) AS eligible_stations,\n    COUNT(*) FILTER (\n        WHERE station.num_bikes_available = 0\n    ) AS empty_stations\nFROM eligible\n"
+}

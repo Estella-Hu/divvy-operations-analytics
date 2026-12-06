@@ -1,0 +1,36 @@
+{
+  "source": "artifacts/divvy/history/downloads/202512-divvy-tripdata.zip",
+  "method": "Python stdlib CSV scan; integer microsecond duration sums",
+  "scope": "Positive-duration trips starting in December 2025",
+  "timestamp_assumption": "Source timestamps treated as local wall-clock time",
+  "invalid_time_rows": 0,
+  "actual": {
+    "all": {
+      "trip_count": 140522,
+      "total_duration_seconds": "108505003.838",
+      "average_minutes_2dp": "12.87"
+    },
+    "at_most_24h": {
+      "trip_count": 140400,
+      "total_duration_seconds": "97531440.869",
+      "average_minutes_2dp": "11.58"
+    }
+  },
+  "expected_from_chat": {
+    "all": {
+      "trip_count": 140522,
+      "average_minutes_2dp": "12.87"
+    },
+    "at_most_24h": {
+      "trip_count": 140400,
+      "average_minutes_2dp": "11.58"
+    }
+  },
+  "checks": {
+    "all.trip_count": true,
+    "all.average_minutes_2dp": true,
+    "at_most_24h.trip_count": true,
+    "at_most_24h.average_minutes_2dp": true
+  },
+  "passed": true
+}

@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "evidence/daily_windows.csv",
+      "bytes": 1817,
+      "sha256": "5f282308eb91541a2c94d4e55bcffb77ab5eaba6dafc07ed65a15f946bbb249c"
+    },
+    {
+      "path": "evidence/daily_windows_verification.json",
+      "bytes": 724,
+      "sha256": "1dd611243bc54046b2307671fb514efbd98e8e98331e8e13952faed569727eef"
+    },
+    {
+      "path": "evidence/history_eda_summary.json",
+      "bytes": 1118,
+      "sha256": "163983e1c3f302f4ccad3908594f9df8c4336d5c6cb7e26ebf91650c89137216"
+    },
+    {
+      "path": "evidence/history_duration_independent_check.json",
+      "bytes": 1003,
+      "sha256": "2dff9eb8f0bcbff1c268c3c20f598bea9c93a4d2df1bdf8ccec5bff3fec256ef"
+    },
+    {
+      "path": "evidence/file_format_benchmark.json",
+      "bytes": 2664,
+      "sha256": "1a7ecbc5898eacc9f8335066866ad8f1db118f34a210ca1e4f79d7685363799d"
+    },
+    {
+      "path": "evidence/file_format_benchmark.sql",
+      "bytes": 691,
+      "sha256": "d857a943937dd4a9533fa7fff5e8d4f903ab43a10cd0ecfbea128b74e32cc403"
+    },
+    {
+      "path": "evidence/file_format_benchmark_trials.csv",
+      "bytes": 457,
+      "sha256": "50422ee337b62cd77e45761bc1b474782fb5a95c0720df3977c08f6a38b64258"
+    },
+    {
+      "path": "evidence/observation_window_verification.json",
+      "bytes": 1538,
+      "sha256": "dd473004a9ab0493734d0ee8449a91feaa4cb9dfd46fbac8acfc4f754d38f94d"
+    },
+    {
+      "path": "evidence/observation_window_summary.csv",
+      "bytes": 5249,
+      "sha256": "2d5d20d678b73bde5b501d9ba1196de4d285ed5f11e56c2c73dda715740741d6"
+    },
+    {
+      "path": "evidence/postgres_history_publish.json",
+      "bytes": 217,
+      "sha256": "ceca7344dff8a139cb7d699c00e3afe8f26af321865d1c3109d3173ed8488990"
+    },
+    {
+      "path": "evidence/sql_check_20261206T005538_618723Z_99fdaa4e.json",
+      "bytes": 1278,
+      "sha256": "663168a2f16c8cb9c273e8ba17769d50c910f61ee5e3575e58d8d8fe76068a5c"
+    },
+    {
+      "path": "evidence/mongo_check_20261206T005538_618723Z_99fdaa4e.json",
+      "bytes": 1729,
+      "sha256": "8209a113bcf11d532080058c1586ff76e29ac70ec6b01001cff7215f55ba13c3"
+    },
+    {
+      "path": "evidence/cloud/history-check-001-report.json",
+      "bytes": 1496,
+      "sha256": "3a140a730a536961c6a4188313105bedc9aa7187387b6d4e9bacbb25487f8883"
+    },
+    {
+      "path": "evidence/cloud/history-check-001-batch.json",
+      "bytes": 2913,
+      "sha256": "2dca004945954c1b6e7ace686ca193cd9e9a747087490c850810ea082a45b708"
+    },
+    {
+      "path": "figures/daily_trips_moving_average.png",
+      "bytes": 120277,
+      "sha256": "d4bd2def64d9ee2275093045ca9fec5af27036def1d0d6900f8ac3a54ca413f7"
+    },
+    {
+      "path": "figures/daily_trips_moving_average.pdf",
+      "bytes": 28567,
+      "sha256": "1b9267837e60693b50bb5bdc945b9736ca465e9c8fe96c85cd2213378fb15853"
+    },
+    {
+      "path": "figures/history_eda.png",
+      "bytes": 166711,
+      "sha256": "b918febed9647fa83d6af87f8b560d2c143ed5673d6c52cf75b28c66d744afcd"
+    },
+    {
+      "path": "figures/history_eda.pdf",
+      "bytes": 23798,
+      "sha256": "eb5efc4dfd74174e6124b522aa94d90572ae74d3f8f9da4d129d9de91b73566c"
+    },
+    {
+      "path": "figures/station_availability_window.png",
+      "bytes": 127939,
+      "sha256": "aaa93ad8ddb1301318b63db0e94dd8c1cd2f61752a5a553cc8f5b6c941f0f1f0"
+    },
+    {
+      "path": "figures/station_availability_window.pdf",
+      "bytes": 30489,
+      "sha256": "52695bf1827b9ce246760511826c29937b4e7fcca0bfe76fcc0a3989ae4af3ee"
+    },
+    {
+      "path": "figures/station_availability_window_metadata.json",
+      "bytes": 346,
+      "sha256": "c03d93207761da30aa46d8b858d3969cd1af4753ef5146877aacfd636b2c3ffd"
+    }
+  ]
+}

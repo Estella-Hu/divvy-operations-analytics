@@ -1,0 +1,4 @@
+pyspark==3.5.7
+duckdb==1.4.3
+pymongo==4.15.5
+python-dotenv==1.2.1

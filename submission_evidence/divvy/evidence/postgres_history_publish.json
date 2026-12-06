@@ -1,0 +1,10 @@
+{
+  "schema": "divvy",
+  "daily_rows": 31,
+  "station_rows": 1231,
+  "trip_count": 140522,
+  "departures": 113598,
+  "arrivals": 110489,
+  "verification": "Every published row and column matched.",
+  "passed": true
+}
