@@ -185,8 +185,13 @@ cloud verification, and application domain adaptation.
 
 ## Reproduction and submission status
 
-Individual stages have been executed and checked.
-A full fresh-checkout reproduction has not yet been verified.
+A fresh clone was used to verify application dependency installation,
+222 Python tests under Python 3.12.13, content consistency checks,
+and the Next.js production build.
+
+Full end-to-end reproduction of data acquisition, pipeline execution,
+database publication, and cloud validation from a fresh checkout
+has not yet been verified.
 
 A curated evidence bundle is included under
 `submission_evidence/divvy/`. Original generated outputs remain
